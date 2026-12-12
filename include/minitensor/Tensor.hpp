@@ -194,7 +194,7 @@ namespace mt
             }
             shape.setShape(dim, end - begin);
             shape.setStride(dim, m_shape.getStride(dim));
-            for (uint8_t i = dim; i < D; ++i)
+            for (uint8_t i = dim; i < (D - 1); ++i)
             {
                 shape.setShape(i, m_shape[i]);
                 shape.setStride(i, m_shape.getStride(i));
@@ -216,7 +216,7 @@ namespace mt
             }
             shape.setShape(dim, end - begin);
             shape.setStride(dim, m_shape.getStride(dim));
-            for (uint8_t i = dim; i < D; ++i)
+            for (uint8_t i = dim; i < (D - 1); ++i)
             {
                 shape.setShape(i, m_shape[i]);
                 shape.setStride(i, m_shape.getStride(i));
@@ -382,7 +382,7 @@ namespace mt
             }
             shape.setShape(dim, end - begin);
             shape.setStride(dim, m_shape.getStride(dim));
-            for (uint8_t i = dim; i < D; ++i)
+            for (uint8_t i = dim; i < (D - 1); ++i)
             {
                 shape.setShape(i, m_shape[i]);
                 shape.setStride(i, m_shape.getStride(i));
